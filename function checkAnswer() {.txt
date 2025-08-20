@@ -1,0 +1,12 @@
+function checkAnswer() {
+  const answer = document.getElementById('answer').value.trim().toLowerCase();
+  const result = document.getElementById('result');
+
+  if (answer === "hybrid theory") {
+    result.textContent = "正解！🎉";
+    result.style.color = "lightgreen";
+  } else {
+    result.textContent = "不正解…😢";
+    result.style.color = "red";
+  }
+}

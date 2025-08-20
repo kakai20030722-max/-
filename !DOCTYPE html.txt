@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Linkin Park Fan Page</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Linkin Park ファンページ</h1>
+    <nav>
+      <ul>
+        <li><a href="#bio">バイオグラフィー</a></li>
+        <li><a href="#albums">アルバム</a></li>
+        <li><a href="#quiz">クイズ</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="bio">
+    <h2>バイオグラフィー</h2>
+    <p>
+      Linkin Park（リンキンパーク）はアメリカのロックバンドで、1996年に結成されました。  
+      ニューメタルやラップロックのスタイルで世界的に人気があります。
+    </p>
+  </section>
+
+  <section id="albums">
+    <h2>代表的なアルバム</h2>
+    <ul>
+      <li>Hybrid Theory (2000)</li>
+      <li>Meteora (2003)</li>
+      <li>Minutes to Midnight (2007)</li>
+      <li>A Thousand Suns (2010)</li>
+    </ul>
+  </section>
+
+  <section id="quiz">
+    <h2>Linkin Park クイズ</h2>
+    <p>質問: Linkin Park のデビューアルバムは何ですか？</p>
+    <input type="text" id="answer" placeholder="答えを入力">
+    <button onclick="checkAnswer()">回答</button>
+    <p id="result"></p>
+  </section>
+
+  <footer>
+    <p>© 2025 Linkin Park Fan Page</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
